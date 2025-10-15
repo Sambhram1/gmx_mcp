@@ -1,0 +1,8 @@
+rpcs:
+  arbitrum: https://arbitrum.meowrpc.com
+  avalanche: avax_rpc
+chain_ids:
+  arbitrum: 42161
+  avalanche: 43114
+private_key: "a0ae2f0d262e1cf57c025b85e4aa28a5a829bb662ace55494fca20427bc197e5"
+user_wallet_address: "0x251673Db0239948037fA4FE6C1Cf87E90109CEbC"

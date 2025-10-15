@@ -1,0 +1,17 @@
+# MCP Server Requirements
+mcp>=1.0.0
+
+# HTTP Server Requirements (for mcp_server_http.py)
+fastapi>=0.104.0
+uvicorn[standard]>=0.24.0
+pydantic>=2.0.0
+
+# GMX SDK Dependencies (from pyproject.toml)
+# NOTE: GMX SDK requires exactly web3==6.10.0, newer versions may cause errors
+numpy>=1.26.3
+hexbytes>=0.3.1
+web3==6.10.0
+pyyaml>=6.0.1
+pandas>=1.4.2
+numerize>=0.12
+Packaging>=24.1
